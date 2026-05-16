@@ -1,0 +1,23 @@
+import random
+chamber_list = []
+alives=[]
+died=""
+for i in range(6):
+    choosen = input("type prisons name ")
+    print("{} go to gas chamber ".format(choosen))
+    chamber_list.append(choosen)
+print(chamber_list)
+gun_fired = False
+print("SS Captain proper gun for Russian...")
+cycle=1
+r=random.randint(1,6)
+while gun_fired == False:
+    if cycle == r:
+        print("BOOOM  sergent {} died".format(chamber_list[cycle-1]))
+        died=chamber_list[cycle-1]
+        gun_fired = True
+    else:
+        print("tık  sergent {} alive lets continue with {}.man".format(chamber_list [cycle-1],cycle+1))
+        alives.append(chamber_list [cycle-1])
+        cycle = cycle + 1
+
